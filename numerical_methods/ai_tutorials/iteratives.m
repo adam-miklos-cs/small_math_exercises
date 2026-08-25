@@ -110,8 +110,8 @@ D = diag(diag(A));
 L_plus_U = A - D;
 
 % The Transition Matrix B = P^{-1}Q  => For Jacobi: B = -D^{-1}(L+U)
-B_jacobi = -inv(D) * L_plus_U;
-c_jacobi = inv(D) * b;
+B_jacobi = -D \ L_plus_U;
+c_jacobi = D \ b;
 
 % Calculate Spectral Radius
 rho_jacobi = max(abs(eig(B_jacobi)));
@@ -135,8 +135,8 @@ L_plus_D = tril(A);   % Lower triangle including diagonal
 U_matrix = triu(A, 1); % Strict upper triangle
 
 % The Transition Matrix B = P^{-1}Q  => For GS: B = -(L+D)^{-1} * U
-B_gs = -inv(L_plus_D) * U_matrix;
-c_gs = inv(L_plus_D) * b;
+B_gs = -L_plus_D \ U_matrix;
+c_gs = L_plus_D \ b;
 
 % Calculate Spectral Radius
 rho_gs = max(abs(eig(B_gs)));

@@ -2,13 +2,16 @@
 
 Welcome to my repository of mathematical explorations, algorithms, and problem-solving exercises. This collection showcases my work across various areas of applied mathematics, computer science, and data-driven engineering. I have implemented these using a combination of Python, MATLAB, and C++.
 
+> [!NOTE]
+> **Learning with AI**: Some of the scripts in this repository (particularly the tutorial-like MATLAB scripts) were generated collaboratively with an AI tutor. Using AI as a personalized tutor has been an incredible way for me to explore and deeply understand complex numerical methods.
+
 ## 📂 Repository Structure
 
 The repository is organized into several key areas of mathematics:
 
 ### 1. Numerical Methods (`/numerical_methods`)
 This section contains implementations of foundational numerical algorithms.
-- **ELTE Coursework (`/elte_course`)**: Scripts and exercises from numerical methods coursework at Eötvös Loránd University (ELTE). Includes implementations for iterative methods, polynomial basics, error calculations, and splines.
+- **AI Tutorials (`/ai_tutorials`)**: Interactive learning scripts generated while studying numerical methods with an AI tutor. These scripts include detailed explanations and theoretical demonstrations for iterative methods, polynomial basics, error calculations, and splines.
 - **Custom Implementations (`/custom_implementations`)**: My own implementations of matrix factorizations like LU and QR decomposition.
 - **Notebooks & Scripts**: Additional matrix decomposition scripts (`eigen.mlx`, `basic_matrix_decompositions.mlx`, `gauss1.ipynb`, etc.).
 
