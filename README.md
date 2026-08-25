@@ -23,12 +23,7 @@ A collection of notebooks and MATLAB scripts focusing on the core mathematical c
 ### 4. Probability & Statistics (`/probability_statistics`)
 Various statistical models and probability problems, including implementations simulating the Birthday Problem and binomial models.
 
-### 5. Math Algorithms (`/math_algorithms`)
-Contains a Python package focused on discrete mathematics and algorithms.
-- **Topics included**: Polynomial arithmetic, stable marriage problem (Gale-Shapley algorithm), finite fields, and linear system solvers.
-- Fully tested using `pytest`.
-
-### 6. Project Euler (`/project_euler`)
+### 5. Project Euler (`/project_euler`)
 My solutions to various computationally challenging math problems from [Project Euler](https://projecteuler.net/). Solutions here are mostly written in C++ for performance.
 
 ## 🛠️ Technologies & Languages Used
