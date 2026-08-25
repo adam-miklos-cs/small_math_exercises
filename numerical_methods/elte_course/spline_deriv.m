@@ -45,7 +45,7 @@ subplot(2, 2, 2)
 title("Derivative of the interpolating polynomial using polyfit")
 hold on
 plot([0, 4], df([0, 4]), "*", x, ydf, "r", x, ydp, "g")
-legend("Additional codition points", "Derivative of f", "Derivative of the interpolating polynomial")
+legend("Additional condition points", "Derivative of f", "Derivative of the interpolating polynomial")
 hold off
 
 subplot(2, 2, 3)
@@ -59,7 +59,7 @@ subplot(2, 2, 4)
 title("Derivative of the interpolating polynomial using splines")
 hold on
 plot([0, 4], df([0, 4]), "*", x, ydf, "r", x, ds, "g")
-legend("Additional codition points", "Derivative of f", "Derivative of the interpolating spline")
+legend("Additional condition points", "Derivative of f", "Derivative of the interpolating spline")
 hold off
 
 e_fp = norm(yf - yp, "inf");
