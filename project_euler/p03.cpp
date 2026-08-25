@@ -2,22 +2,19 @@
 
 const long long MAX_FACTOR = 10000;
 
-int main()
-{
+int main() {
 
-    long long x;
-    std::cin >> x;
-    long long ans = 0;
-    for (int factor = 2; factor <= MAX_FACTOR; ++factor)
-    {
-        while (x % factor == 0)
-        {
-            ans = factor;
-            x /= factor;
-        }
+  long long x;
+  std::cin >> x;
+  long long ans = 0;
+  for (int factor = 2; factor <= MAX_FACTOR; ++factor) {
+    while (x % factor == 0) {
+      ans = factor;
+      x /= factor;
     }
+  }
 
-    std::cout << x << " " << ans << '\n';
+  std::cout << x << " " << ans << '\n';
 
-    return 0;
+  return 0;
 }
