@@ -1,0 +1,16 @@
+- Chapter 4: Exercises
+
+- Write a web app that implements the distribution and reconstruction of the secret
+sharing protocol using the polynomial interpolation algorithm presented in this chapter,
+using modular arithmetic with a 32-bit modulus p.
+
+- The Chinese Remainder Theorem is stated as follows. Suppose M > 1 is an integer
+and M = m1 · m2 · · · mk where each mi > 1 is an integer. Suppose further that for each
+i, j, the greatest common divisor of mi and mj is 1. Let r1 , . . . , rk be integers such that
+0 ≤ ri < mi (ri is considered a desired remainder when dividing by mi ). Then there is
+a unique x with 0 ≤ x < M such that x = ri mod mi for all i. One can construct the
+desired number directly, provided one knows how to find multiplicative inverses, and the
+proof is identical to the polynomial interpolation theorem. Find a source that expands on
+the details and try to understand them.
+
+
