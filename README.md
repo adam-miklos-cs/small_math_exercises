@@ -34,5 +34,4 @@ My solutions to various computationally challenging math problems from [Project 
 ## 🚀 How to Navigate
 Feel free to explore the subdirectories. Many Python projects include Jupyter notebooks for easy visualization. MATLAB files (`.m` and `.mlx`) can be viewed in the MATLAB IDE.
 
----
-*Continuously learning and exploring the intersection of mathematics and code.*
+
